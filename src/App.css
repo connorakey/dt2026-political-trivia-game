@@ -55,7 +55,6 @@
 }
 
 .home-page,
-.coming-soon-page,
 .contact-page,
 .gallery-page,
 .planning-documents-page {
@@ -68,8 +67,7 @@
 	color: #242424;
 }
 
-.home-section,
-.coming-soon-page {
+.home-section {
 	display: flex;
 	flex-direction: column;
 	align-items: center;
@@ -77,8 +75,7 @@
 	gap: 32px;
 }
 
-.home-section h1,
-.coming-soon-page h1 {
+.home-section h1 {
 	margin: 0;
 	color: #242424;
 	font-family: 'Horizon', Arial, sans-serif;
@@ -113,15 +110,6 @@
 	font-size: 20px;
 	line-height: 1.5;
 	color: #1b1b1b;
-}
-
-.coming-soon-page h1 {
-	font-size: 56px;
-}
-
-.coming-soon-page p {
-	margin: 0;
-	font-size: 22px;
 }
 
 .contact-page {
@@ -559,8 +547,7 @@
 	cursor: pointer;
 }
 
-.play-now-button,
-.back-link {
+.play-now-button {
 	display: flex;
 	align-items: center;
 	justify-content: center;
@@ -576,13 +563,6 @@
 	min-height: 110px;
 	padding: 0 28px;
 	font-size: 28px;
-}
-
-.back-link {
-	margin-top: 24px;
-	padding: 14px 24px;
-	border-radius: 28px;
-	font-size: 18px;
 }
 
 @media (max-width: 1100px) {

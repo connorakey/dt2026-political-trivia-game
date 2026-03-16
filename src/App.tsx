@@ -356,18 +356,6 @@ function GamePage() {
   )
 }
 
-function ComingSoonPage() {
-  return (
-    <main className="coming-soon-page">
-      <h1>Coming Soon</h1>
-      <p>This part of the site was not asked to be built in the assignment yet.</p>
-      <Link className="back-link" to="/">
-        Back to Home
-      </Link>
-    </main>
-  )
-}
-
 function PlanningDocumentsPage() {
   return (
     <main className="planning-documents-page">
@@ -491,7 +479,6 @@ function App() {
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/gallery" element={<GalleryPage />} />
         <Route path="/planning-documents" element={<PlanningDocumentsPage />} />
-        <Route path="/coming-soon" element={<ComingSoonPage />} />
       </Routes>
     </>
   )
