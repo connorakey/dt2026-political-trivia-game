@@ -157,6 +157,16 @@ function HomePage() {
         <Link className="play-now-button" to="/game">
           Play Now
         </Link>
+
+        <section className="home-passion-section">
+          <h2>My Passion For Politics</h2>
+          <p>
+            Politics has always been a subject that fascinates me. Politics is one of the few fields that directly affects every aspect of our lives,
+            from the economy to our personal liberties to the environment we live in. I'm passionate about politics because I believe that understanding how our government and political systems work is essential in the modern day world.
+            It's one of the few subjects that combines history, economics, and current events into one field of study. I also find it fascinating studying different political ideologies, how they were implemented in different countries and how they succeeded and failed.
+            As politics combines so many different subjects and fields I have an interest in, and it has such a direct impact on our lives I found it impossible to not be engaged and passionate about the subject.
+          </p>
+        </section>
       </div>
     </main>
   )

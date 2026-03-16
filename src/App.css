@@ -89,6 +89,32 @@
 	font-size: 64px;
 }
 
+.home-passion-section {
+	width: min(920px, 100%);
+	padding: 26px;
+	border-radius: 32px;
+	background-color: #7a7a7a;
+	border: 1px solid #666666;
+	box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+	text-align: left;
+}
+
+.home-passion-section h2 {
+	margin: 0;
+	font-size: 34px;
+	line-height: 1.1;
+	text-transform: uppercase;
+	font-family: 'Horizon', Arial, sans-serif;
+	color: #111111;
+}
+
+.home-passion-section p {
+	margin: 12px 0 0;
+	font-size: 20px;
+	line-height: 1.5;
+	color: #1b1b1b;
+}
+
 .coming-soon-page h1 {
 	font-size: 56px;
 }
@@ -290,6 +316,14 @@
 	font-size: 64px;
 	line-height: 1;
 	text-transform: uppercase;
+
+	.home-passion-section h2 {
+		font-size: 28px;
+	}
+
+	.home-passion-section p {
+		font-size: 18px;
+	}
 	font-family: 'Horizon', Arial, sans-serif;
 	color: #000000;
 }
@@ -593,6 +627,22 @@
 
 	.game-question-text {
 		font-size: 24px;
+	}
+
+	.home-section h1 {
+		font-size: 48px;
+	}
+
+	.home-passion-section {
+		padding: 20px;
+	}
+
+	.home-passion-section h2 {
+		font-size: 24px;
+	}
+
+	.home-passion-section p {
+		font-size: 16px;
 	}
 
 	.game-answer-grid-multiple,
